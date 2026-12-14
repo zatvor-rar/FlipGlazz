@@ -1,0 +1,9 @@
+App(
+    appid="crimson_eye",
+    name="Crimson Eye",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="crimson_eye_app",
+    requires=["gui"],
+    stack_size=4096,
+    fap_category="Misc",
+)
